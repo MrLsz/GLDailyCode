@@ -1,45 +1,46 @@
 # GLDailyCode
 
-日常 LeetCode 刷题记录，共 **36** 题。
+日常 LeetCode 刷题记录，共 **37** 题。
 
-| 分类 | 题目 | 实现 | 题解 |
-| --- | --- | --- | --- |
-| Hash | [#1 两数之和](https://leetcode.cn/problems/two-sum/) | [Leetcode_1.java](code/src/main/java/gldailycode/hash/Leetcode_1.java) | [题解](solutions/hash/Leetcode-1-两数之和.md) |
-| Hash | [#49 字母异位词分组](https://leetcode.cn/problems/group-anagrams/) | [Leetcode_49.java](code/src/main/java/gldailycode/hash/Leetcode_49.java) | [题解](solutions/hash/Leetcode-49-字母异位词分组.md) |
-| Hash | [#146 LRU 缓存](https://leetcode.cn/problems/lru-cache/) | [Leetcode_146.java](code/src/main/java/gldailycode/hash/Leetcode_146.java) | [题解](solutions/hash/Leetcode-146-LRU缓存.md) |
-| Hash | [#169 多数元素](https://leetcode.cn/problems/majority-element/) | [Leetcode_169.java](code/src/main/java/gldailycode/hash/Leetcode_169.java) | [题解](solutions/hash/Leetcode-169-多数元素.md) |
-| 滑动窗口 | [#3 无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/) | [Leetcode_3.java](code/src/main/java/gldailycode/string/Leetcode_3.java) | [题解](solutions/string/Leetcode-3-无重复字符的最长子串.md) |
-| 双指针 | [#11 盛水容器](https://leetcode.cn/problems/container-with-most-water/) | [Leetcode_11.java](code/src/main/java/gldailycode/double_point/Leetcode_11.java) | [题解](solutions/double_point/Leetcode-11-盛水容器.md) |
-| 双指针 | [#15 三数之和](https://leetcode.cn/problems/3sum/) | [Leetcode_15.java](code/src/main/java/gldailycode/double_point/Leetcode_15.java) | [题解](solutions/double_point/Leetcode-15-三数之和.md) |
-| 双指针 | [#141 环形链表](https://leetcode.cn/problems/linked-list-cycle/) | [Leetcode_141.java](code/src/main/java/gldailycode/double_point/Leetcode_141.java) | [题解](solutions/double_point/Leetcode-141-环形链表.md) |
-| 双指针 | [#344 反转字符串](https://leetcode.cn/problems/reverse-string/) | [Leetcode_344.java](code/src/main/java/gldailycode/double_point/Leetcode_344.java) | [题解](solutions/double_point/Leetcode-344-反转字符串.md) |
-| Stack | [#20 有效括号](https://leetcode.cn/problems/valid-parentheses/) | [Leetcode_20.java](code/src/main/java/gldailycode/stack/Leetcode_20.java) | [题解](solutions/stack/Leetcode-20-有效括号.md) |
-| 链表 | [#2 两数相加](https://leetcode.cn/problems/add-two-numbers/) | [Leetcode_2.java](code/src/main/java/gldailycode/link_list/Leetcode_2.java) | [题解](solutions/link_list/Leetcode-2-两数相加.md) |
-| 链表 | [#21 合并两个有序链表](https://leetcode.cn/problems/merge-two-sorted-lists/) | [Leetcode_21.java](code/src/main/java/gldailycode/link_list/Leetcode_21.java) | [题解](solutions/link_list/Leetcode-21-合并两个有序链表.md) |
-| 链表 | [#206 反转链表](https://leetcode.cn/problems/reverse-linked-list/) | [Leetcode_206.java](code/src/main/java/gldailycode/link_list/Leetcode_206.java) | [题解](solutions/link_list/Leetcode-206-反转链表.md) |
-| 回溯 | [#46 全排列](https://leetcode.cn/problems/permutations/) | [Leetcode_46.java](code/src/main/java/gldailycode/backtrack/Leetcode_46.java) | [题解](solutions/backtrack/Leetcode-46-全排列.md) |
-| 回溯 | [#78 子集](https://leetcode.cn/problems/subsets/) | [Leetcode_78.java](code/src/main/java/gldailycode/backtrack/Leetcode_78.java) | [题解](solutions/backtrack/Leetcode-78-子集.md) |
-| 数组 | [#53 最大子数组和](https://leetcode.cn/problems/maximum-subarray/) | [Leetcode_53.java](code/src/main/java/gldailycode/array/Leetcode_53.java) | [题解](solutions/array/Leetcode-53-最大子数组和.md) |
-| 数组 | [#283 移动零](https://leetcode.cn/problems/move-zeroes/) | [Leetcode_283.java](code/src/main/java/gldailycode/array/Leetcode_283.java) | [题解](solutions/array/Leetcode-283-移动零.md) |
-| 排序/区间 | [#56 合并区间](https://leetcode.cn/problems/merge-intervals/) | [Leetcode_56.java](code/src/main/java/gldailycode/greedy/Leetcode_56.java) | [题解](solutions/greedy/Leetcode-56-合并区间.md) |
-| DP | [#5 最长回文子串](https://leetcode.cn/problems/longest-palindromic-substring/) | [Leetcode_5.java](code/src/main/java/gldailycode/dp/Leetcode_5.java) | [题解](solutions/dp/Leetcode-5-最长回文子串.md) |
-| DP | [#62 不同路径](https://leetcode.cn/problems/unique-paths/) | [Leetcode_62.java](code/src/main/java/gldailycode/dp/Leetcode_62.java) | [题解](solutions/dp/Leetcode-62-不同路径.md) |
-| DP | [#70 爬楼梯](https://leetcode.cn/problems/climbing-stairs/) | [Leetcode_70.java](code/src/main/java/gldailycode/dp/Leetcode_70.java) | [题解](solutions/dp/Leetcode-70-爬楼梯.md) |
-| DP | [#121 买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/) | [Leetcode_121.java](code/src/main/java/gldailycode/dp/Leetcode_121.java) | [题解](solutions/dp/Leetcode-121-买卖股票的最佳时机.md) |
-| DP | [#322 零钱兑换](https://leetcode.cn/problems/coin-change/) | [Leetcode_322.java](code/src/main/java/gldailycode/dp/Leetcode_322.java) | [题解](solutions/dp/Leetcode-322-零钱兑换.md) |
-| Tree | [#102 层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/) | [Leetcode_102.java](code/src/main/java/gldailycode/tree/Leetcode_102.java) | [题解](solutions/tree/Leetcode-102-层序遍历.md) |
-| Tree | [#104 最大深度](https://leetcode.cn/problems/maximum-depth-of-binary-tree/) | [Leetcode_104.java](code/src/main/java/gldailycode/tree/Leetcode_104.java) | [题解](solutions/tree/Leetcode-104-最大深度.md) |
-| Tree | [#226 翻转二叉树](https://leetcode.cn/problems/invert-binary-tree/) | [Leetcode_226.java](code/src/main/java/gldailycode/link_list/Leetcode_226.java) | [题解](solutions/tree/Leetcode-226-翻转二叉树.md) |
-| 位运算 | [#137 只出现一次的数字 II](https://leetcode.cn/problems/single-number-ii/) | [Leetcode_137.java](code/src/main/java/gldailycode/bit_operator/Leetcode_137.java) | [题解](<solutions/bit_operator/Leetcode-137-只出现一次的数字 II.md>) |
-| DFS/BFS | [#200 岛屿数量](https://leetcode.cn/problems/number-of-islands/) | [Leetcode_200.java](code/src/main/java/gldailycode/dfs_bfs/Leetcode_200.java) | [题解](solutions/dfs_bfs/Leetcode-200-岛屿数量.md) |
-| 堆 | [#215 第K大元素](https://leetcode.cn/problems/kth-largest-element-in-an-array/) | [Leetcode_215.java](code/src/main/java/gldailycode/heap/Leetcode_215.java) | [题解](solutions/heap/Leetcode-215-第K大元素.md) |
-| Queue | [#225 用队列实现栈](https://leetcode.cn/problems/implement-stack-using-queues/) | [Leetcode_225.java](code/src/main/java/gldailycode/queue/Leetcode_225.java) | [题解](solutions/queue/Leetcode-225-用队列实现栈.md) |
-| Queue | [#232 用栈实现队列](https://leetcode.cn/problems/implement-queue-using-stacks/) | [Leetcode_232.java](code/src/main/java/gldailycode/queue/Leetcode_232.java) | [题解](solutions/queue/Leetcode-232-用栈实现队列.md) |
-| 前缀和 | [#303 区域和检索](https://leetcode.cn/problems/range-sum-query-immutable/) | [Leetcode_303.java](code/src/main/java/gldailycode/prefix_sum/Leetcode_303.java) | [题解](solutions/prefix_sum/Leetcode-303-区域和检索.md) |
-| Greedy | [#455 分发饼干](https://leetcode.cn/problems/assign-cookies/) | [Leetcode_455.java](code/src/main/java/gldailycode/greedy/Leetcode_455.java) | [题解](solutions/greedy/Leetcode-455-分发饼干.md) |
-| 二分 | [#33 搜索旋转排序数组](https://leetcode.cn/problems/search-in-rotated-sorted-array/) | [Leetcode_33.java](code/src/main/java/gldailycode/binary_search/Leetcode_33.java) | [题解](solutions/binary_search/Leetcode-33-搜索旋转排序数组.md) |
-| 二分 | [#704 二分查找](https://leetcode.cn/problems/binary-search/) | [Leetcode_704.java](code/src/main/java/gldailycode/binary_search/Leetcode_704.java) | [题解](solutions/binary_search/Leetcode-704-二分查找.md) |
-| 单调栈 | [#739 每日温度](https://leetcode.cn/problems/daily-temperatures/) | [Leetcode_739.java](code/src/main/java/gldailycode/stack/Leetcode_739.java) | [题解](solutions/stack/Leetcode-739-每日温度.md) |
+| 序号 | 分类 | 题目 | 实现 | 题解 |
+| --- | --- | --- | --- | --- |
+| 1 | Hash | [#1 两数之和](https://leetcode.cn/problems/two-sum/) | [Leetcode_1.java](code/src/main/java/gldailycode/hash/Leetcode_1.java) | [题解](solutions/hash/Leetcode-1-两数之和.md) |
+| 2 | Hash | [#49 字母异位词分组](https://leetcode.cn/problems/group-anagrams/) | [Leetcode_49.java](code/src/main/java/gldailycode/hash/Leetcode_49.java) | [题解](solutions/hash/Leetcode-49-字母异位词分组.md) |
+| 3 | Hash | [#146 LRU 缓存](https://leetcode.cn/problems/lru-cache/) | [Leetcode_146.java](code/src/main/java/gldailycode/hash/Leetcode_146.java) | [题解](solutions/hash/Leetcode-146-LRU缓存.md) |
+| 4 | Hash | [#169 多数元素](https://leetcode.cn/problems/majority-element/) | [Leetcode_169.java](code/src/main/java/gldailycode/hash/Leetcode_169.java) | [题解](solutions/hash/Leetcode-169-多数元素.md) |
+| 5 | 滑动窗口 | [#3 无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/) | [Leetcode_3.java](code/src/main/java/gldailycode/string/Leetcode_3.java) | [题解](solutions/string/Leetcode-3-无重复字符的最长子串.md) |
+| 6 | 双指针 | [#11 盛水容器](https://leetcode.cn/problems/container-with-most-water/) | [Leetcode_11.java](code/src/main/java/gldailycode/double_point/Leetcode_11.java) | [题解](solutions/double_point/Leetcode-11-盛水容器.md) |
+| 7 | 双指针 | [#15 三数之和](https://leetcode.cn/problems/3sum/) | [Leetcode_15.java](code/src/main/java/gldailycode/double_point/Leetcode_15.java) | [题解](solutions/double_point/Leetcode-15-三数之和.md) |
+| 8 | 双指针 | [#141 环形链表](https://leetcode.cn/problems/linked-list-cycle/) | [Leetcode_141.java](code/src/main/java/gldailycode/double_point/Leetcode_141.java) | [题解](solutions/double_point/Leetcode-141-环形链表.md) |
+| 9 | 双指针 | [#344 反转字符串](https://leetcode.cn/problems/reverse-string/) | [Leetcode_344.java](code/src/main/java/gldailycode/double_point/Leetcode_344.java) | [题解](solutions/double_point/Leetcode-344-反转字符串.md) |
+| 10 | Stack | [#20 有效括号](https://leetcode.cn/problems/valid-parentheses/) | [Leetcode_20.java](code/src/main/java/gldailycode/stack/Leetcode_20.java) | [题解](solutions/stack/Leetcode-20-有效括号.md) |
+| 11 | 链表 | [#2 两数相加](https://leetcode.cn/problems/add-two-numbers/) | [Leetcode_2.java](code/src/main/java/gldailycode/link_list/Leetcode_2.java) | [题解](solutions/link_list/Leetcode-2-两数相加.md) |
+| 12 | 链表 | [#21 合并两个有序链表](https://leetcode.cn/problems/merge-two-sorted-lists/) | [Leetcode_21.java](code/src/main/java/gldailycode/link_list/Leetcode_21.java) | [题解](solutions/link_list/Leetcode-21-合并两个有序链表.md) |
+| 13 | 链表 | [#206 反转链表](https://leetcode.cn/problems/reverse-linked-list/) | [Leetcode_206.java](code/src/main/java/gldailycode/link_list/Leetcode_206.java) | [题解](solutions/link_list/Leetcode-206-反转链表.md) |
+| 14 | 回溯 | [#46 全排列](https://leetcode.cn/problems/permutations/) | [Leetcode_46.java](code/src/main/java/gldailycode/backtrack/Leetcode_46.java) | [题解](solutions/backtrack/Leetcode-46-全排列.md) |
+| 15 | 回溯 | [#78 子集](https://leetcode.cn/problems/subsets/) | [Leetcode_78.java](code/src/main/java/gldailycode/backtrack/Leetcode_78.java) | [题解](solutions/backtrack/Leetcode-78-子集.md) |
+| 16 | 数组 | [#53 最大子数组和](https://leetcode.cn/problems/maximum-subarray/) | [Leetcode_53.java](code/src/main/java/gldailycode/array/Leetcode_53.java) | [题解](solutions/array/Leetcode-53-最大子数组和.md) |
+| 17 | 数组 | [#88 合并两个有序数组](https://leetcode.cn/problems/merge-sorted-array/) | [Leetcode_88.java](code/src/main/java/gldailycode/array/Leetcode_88.java) | [题解](solutions/array/Leetcode-88-合并两个有序数组.md) |
+| 18 | 数组 | [#283 移动零](https://leetcode.cn/problems/move-zeroes/) | [Leetcode_283.java](code/src/main/java/gldailycode/array/Leetcode_283.java) | [题解](solutions/array/Leetcode-283-移动零.md) |
+| 19 | 排序/区间 | [#56 合并区间](https://leetcode.cn/problems/merge-intervals/) | [Leetcode_56.java](code/src/main/java/gldailycode/greedy/Leetcode_56.java) | [题解](solutions/greedy/Leetcode-56-合并区间.md) |
+| 20 | DP | [#5 最长回文子串](https://leetcode.cn/problems/longest-palindromic-substring/) | [Leetcode_5.java](code/src/main/java/gldailycode/dp/Leetcode_5.java) | [题解](solutions/dp/Leetcode-5-最长回文子串.md) |
+| 21 | DP | [#62 不同路径](https://leetcode.cn/problems/unique-paths/) | [Leetcode_62.java](code/src/main/java/gldailycode/dp/Leetcode_62.java) | [题解](solutions/dp/Leetcode-62-不同路径.md) |
+| 22 | DP | [#70 爬楼梯](https://leetcode.cn/problems/climbing-stairs/) | [Leetcode_70.java](code/src/main/java/gldailycode/dp/Leetcode_70.java) | [题解](solutions/dp/Leetcode-70-爬楼梯.md) |
+| 23 | DP | [#121 买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/) | [Leetcode_121.java](code/src/main/java/gldailycode/dp/Leetcode_121.java) | [题解](solutions/dp/Leetcode-121-买卖股票的最佳时机.md) |
+| 24 | DP | [#322 零钱兑换](https://leetcode.cn/problems/coin-change/) | [Leetcode_322.java](code/src/main/java/gldailycode/dp/Leetcode_322.java) | [题解](solutions/dp/Leetcode-322-零钱兑换.md) |
+| 25 | Tree | [#102 层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/) | [Leetcode_102.java](code/src/main/java/gldailycode/tree/Leetcode_102.java) | [题解](solutions/tree/Leetcode-102-层序遍历.md) |
+| 26 | Tree | [#104 最大深度](https://leetcode.cn/problems/maximum-depth-of-binary-tree/) | [Leetcode_104.java](code/src/main/java/gldailycode/tree/Leetcode_104.java) | [题解](solutions/tree/Leetcode-104-最大深度.md) |
+| 27 | Tree | [#226 翻转二叉树](https://leetcode.cn/problems/invert-binary-tree/) | [Leetcode_226.java](code/src/main/java/gldailycode/link_list/Leetcode_226.java) | [题解](solutions/tree/Leetcode-226-翻转二叉树.md) |
+| 28 | 位运算 | [#137 只出现一次的数字 II](https://leetcode.cn/problems/single-number-ii/) | [Leetcode_137.java](code/src/main/java/gldailycode/bit_operator/Leetcode_137.java) | [题解](<solutions/bit_operator/Leetcode-137-只出现一次的数字 II.md>) |
+| 29 | DFS/BFS | [#200 岛屿数量](https://leetcode.cn/problems/number-of-islands/) | [Leetcode_200.java](code/src/main/java/gldailycode/dfs_bfs/Leetcode_200.java) | [题解](solutions/dfs_bfs/Leetcode-200-岛屿数量.md) |
+| 30 | 堆 | [#215 第K大元素](https://leetcode.cn/problems/kth-largest-element-in-an-array/) | [Leetcode_215.java](code/src/main/java/gldailycode/heap/Leetcode_215.java) | [题解](solutions/heap/Leetcode-215-第K大元素.md) |
+| 31 | Queue | [#225 用队列实现栈](https://leetcode.cn/problems/implement-stack-using-queues/) | [Leetcode_225.java](code/src/main/java/gldailycode/queue/Leetcode_225.java) | [题解](solutions/queue/Leetcode-225-用队列实现栈.md) |
+| 32 | Queue | [#232 用栈实现队列](https://leetcode.cn/problems/implement-queue-using-stacks/) | [Leetcode_232.java](code/src/main/java/gldailycode/queue/Leetcode_232.java) | [题解](solutions/queue/Leetcode-232-用栈实现队列.md) |
+| 33 | 前缀和 | [#303 区域和检索](https://leetcode.cn/problems/range-sum-query-immutable/) | [Leetcode_303.java](code/src/main/java/gldailycode/prefix_sum/Leetcode_303.java) | [题解](solutions/prefix_sum/Leetcode-303-区域和检索.md) |
+| 34 | Greedy | [#455 分发饼干](https://leetcode.cn/problems/assign-cookies/) | [Leetcode_455.java](code/src/main/java/gldailycode/greedy/Leetcode_455.java) | [题解](solutions/greedy/Leetcode-455-分发饼干.md) |
+| 35 | 二分 | [#33 搜索旋转排序数组](https://leetcode.cn/problems/search-in-rotated-sorted-array/) | [Leetcode_33.java](code/src/main/java/gldailycode/binary_search/Leetcode_33.java) | [题解](solutions/binary_search/Leetcode-33-搜索旋转排序数组.md) |
+| 36 | 二分 | [#704 二分查找](https://leetcode.cn/problems/binary-search/) | [Leetcode_704.java](code/src/main/java/gldailycode/binary_search/Leetcode_704.java) | [题解](solutions/binary_search/Leetcode-704-二分查找.md) |
+| 37 | 单调栈 | [#739 每日温度](https://leetcode.cn/problems/daily-temperatures/) | [Leetcode_739.java](code/src/main/java/gldailycode/stack/Leetcode_739.java) | [题解](solutions/stack/Leetcode-739-每日温度.md) |
 
 ## 总结文章
 
