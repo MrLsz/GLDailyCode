@@ -1,4 +1,4 @@
-package gldailycode.link_list;
+package gldailycode.tree;
 
 import gldailycode.common.TreeNode;
 
