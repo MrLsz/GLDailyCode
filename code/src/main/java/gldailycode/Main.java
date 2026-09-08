@@ -3,9 +3,12 @@
  */
 package gldailycode;
 
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 
 import gldailycode.common.ListNode;
+import gldailycode.dp.Leetcode_139;
 import gldailycode.dp.Leetcode_343;
 import gldailycode.hash.Leetcode_49;
 import gldailycode.link_list.Leetcode_2;
@@ -19,8 +22,11 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        Leetcode_343 leetcode343 = new Leetcode_343();
-        leetcode343.integerBreak(10);
+      Leetcode_139 leetcode = new Leetcode_139();
+      List<String> list = new ArrayList<>();
+      list.add("leet");
+      list.add("code");
+      leetcode.wordBreak("leetcode", list);
     }
 
 }
