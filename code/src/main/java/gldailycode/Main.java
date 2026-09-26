@@ -8,6 +8,9 @@ import java.util.HashMap;
 import java.util.List;
 
 import gldailycode.common.ListNode;
+import gldailycode.double_point.Leetcode_125;
+import gldailycode.double_point.Leetcode_209;
+import gldailycode.double_point.Leetcode_75;
 import gldailycode.dp.Leetcode_139;
 import gldailycode.dp.Leetcode_343;
 import gldailycode.hash.Leetcode_49;
@@ -22,11 +25,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-      Leetcode_139 leetcode = new Leetcode_139();
-      List<String> list = new ArrayList<>();
-      list.add("leet");
-      list.add("code");
-      leetcode.wordBreak("leetcode", list);
+       Leetcode_75 leetcode = new Leetcode_75();
+       leetcode.sortColors(new int[]{2,0,2,1,1,0});
     }
-
 }
