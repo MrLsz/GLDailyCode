@@ -44,10 +44,10 @@
 
 ### 核心思想：完整范围的和 − 数组实际和 = 缺失的数字
 
-`0` 到 `n` 一共 `n + 1` 个连续整数，它们的和可以用高斯公式一步算出：`n * (n + 1) / 2`。数组里放了其中 `n` 个互不相同的数，只缺一个。把「完整和」减去「数组元素和」，差值就是那个缺失的数字。
+`0` 到 `n` 一共 `n + 1` 个连续整数，数组里放了其中 `n` 个互不相同的数，只缺一个。只要把「完整范围的和」减去「数组元素的和」，差值就是那个缺失的数字。
 
 ```
-完整范围：[0, 1, 2, 3]        完整和 = 3 * 4 / 2 = 6
+完整范围：[0, 1, 2, 3]        完整和 = 0 + 1 + 2 + 3 = 6
 实际数组：[3, 0, 1]           实际和 = 3 + 0 + 1 = 4
 缺失的数 = 6 - 4 = 2
 ```
@@ -58,7 +58,7 @@
 
 | 维度 | 复杂度 |
 |------|--------|
-| 时间 | O(n) — 一趟遍历累加元素和 |
+| 时间 | O(n) — 一趟遍历同时累加下标和与元素和 |
 | 空间 | O(1) — 只用了两个 `int` 变量 |
 
 ---
@@ -67,24 +67,23 @@
 
 ### 思路
 
-1. `n = nums.length`，`expectedSum = n * (n + 1) / 2` 直接算出完整和；
-2. 遍历 `nums` 累加 `actualSum`；
-3. 返回 `expectedSum - actualSum`。
+1. `totalIndexSum` 累加下标 `0..n-1`，循环结束再 `+= nums.length` 补上 `n`，得到完整范围 `[0, n]` 的和；
+2. `totalNumSum` 累加数组元素；
+3. 返回 `totalIndexSum - totalNumSum`。
 
 ### 代码
 
 ```java
 public int missingNumber(int[] nums) {
-    int n = nums.length;
-    // 0 ~ n 的完整和（高斯公式）
-    int expectedSum = n * (n + 1) / 2;
-    // 数组实际元素和
-    int actualSum = 0;
-    for (int num : nums) {
-        actualSum += num;
+    int totalIndexSum = 0;
+    int totalNumSum = 0;
+    for (int index = 0; index < nums.length; index++) {
+        totalIndexSum += index;
+        totalNumSum += nums[index];
     }
-    // 差值就是缺失的那个数字
-    return expectedSum - actualSum;
+
+    totalIndexSum += nums.length;
+    return totalIndexSum - totalNumSum;
 }
 ```
 
@@ -94,10 +93,10 @@ public int missingNumber(int[] nums) {
 
 1. **核心公式**：缺失数 = `0~n` 完整和 − 数组元素和。这是唯一的数学关系，抓住了就一句话解决。
 
-2. **完整和用高斯公式一步算出**：`n * (n + 1) / 2` 是 O(1)，比「循环累加 `0..n-1` 再补 `n`」更直接、语义更清晰。原代码里 `totalIndexSum += index` 循环累加其实就是在算这个和，套公式后那一整段可以删掉。
+2. **完整和靠「累加下标再补 n」得到**：循环里 `totalIndexSum += index` 累加的是下标 `0..n-1`，循环结束后 `totalIndexSum += nums.length` 把 `n` 也补进去，`totalIndexSum` 最终就是 `0 + 1 + ... + n` 的完整和。
 
 3. **元素互不相同是前提**：正因为 `[0, n]` 里的数在数组中只出现一次、只缺一个，所以「完整和 − 实际和」恰好等于缺失的那一个数。若有重复或缺失多个，差值就不再唯一对应，此法失效。
 
-4. **边界天然覆盖**：缺 `0` 时 `actualSum` 恰好是 `1..n` 的和，`expectedSum` 等于 `0..n` 的和，差为 `0`；缺 `n` 时 `actualSum` 是 `0..n-1` 的和，差为 `n`。两种情况都不需要额外特判。
+4. **边界天然覆盖**：缺 `0` 时 `totalNumSum` 恰好是 `1..n` 的和，差为 `0`；缺 `n` 时 `totalNumSum` 是 `0..n-1` 的和，差为 `n`。两种情况都不需要额外特判。
 
-5. **`int` 不会溢出**：`n <= 10^4`，完整和约 `5 * 10^7`，远小于 `int` 上限 `2.1 * 10^9`，高斯公式里的 `n * (n + 1)` 用 `int` 计算也安全。
+5. **`int` 不会溢出**：`n <= 10^4`，完整和约 `5 * 10^7`，远小于 `int` 上限 `2.1 * 10^9`，`totalIndexSum` 累加全程用 `int` 也安全。
