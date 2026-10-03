@@ -102,12 +102,11 @@ class Solution {
             return resultList;
         }
 
-        traversal(nums, 0, new int[nums.length], new ArrayList<>());
+        backtrack(nums, new int[nums.length], new ArrayList<>());
         return resultList;
     }
 
-    private void traversal(int[] nums, int currentIndex,
-                           int[] usedFlags, List<Integer> pathList) {
+    private void backtrack(int[] nums, int[] usedFlags, List<Integer> pathList) {
         // 终止条件：路径长度 == 数组长度，找到一个完整排列
         if (pathList.size() == nums.length) {
             resultList.add(new ArrayList<>(pathList)); // 深拷贝
@@ -125,7 +124,7 @@ class Solution {
             usedFlags[index] = 1;
 
             // 递归进入下一层
-            traversal(nums, index + 1, usedFlags, pathList);
+            backtrack(nums, usedFlags, pathList);
 
             // 撤销选择（回溯核心）
             pathList.remove(pathList.size() - 1);
