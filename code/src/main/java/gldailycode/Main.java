@@ -12,6 +12,7 @@ import gldailycode.backtrack.Leetcode_491;
 import gldailycode.common.ListNode;
 import gldailycode.double_point.Leetcode_125;
 import gldailycode.double_point.Leetcode_209;
+import gldailycode.double_point.Leetcode_27;
 import gldailycode.double_point.Leetcode_75;
 import gldailycode.dp.Leetcode_139;
 import gldailycode.dp.Leetcode_343;
@@ -27,7 +28,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        Leetcode_491 leetcode = new Leetcode_491();
-        leetcode.findSubsequences(new int[]{4, 6, 7,7});
+        Leetcode_27 leetcode = new Leetcode_27();
+        leetcode.removeElement(new int[]{3, 2, 2, 3}, 3);
     }
 }
