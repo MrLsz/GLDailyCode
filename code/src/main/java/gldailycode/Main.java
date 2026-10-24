@@ -8,6 +8,7 @@ import java.util.HashMap;
 import java.util.List;
 
 import gldailycode.backtrack.Leetcode_17;
+import gldailycode.backtrack.Leetcode_491;
 import gldailycode.common.ListNode;
 import gldailycode.double_point.Leetcode_125;
 import gldailycode.double_point.Leetcode_209;
@@ -26,7 +27,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        Leetcode_17 leetcode = new Leetcode_17();
-        leetcode.letterCombinations("23");
+        Leetcode_491 leetcode = new Leetcode_491();
+        leetcode.findSubsequences(new int[]{4, 6, 7,7});
     }
 }
