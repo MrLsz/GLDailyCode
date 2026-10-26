@@ -8,6 +8,7 @@ import java.util.HashMap;
 import java.util.List;
 
 import gldailycode.array.Leetcode_347;
+import gldailycode.array.Leetcode_643;
 import gldailycode.backtrack.Leetcode_17;
 import gldailycode.backtrack.Leetcode_491;
 import gldailycode.common.ListNode;
@@ -30,7 +31,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        Leetcode_150 leetcode_150 = new Leetcode_150();
-        leetcode_150.evalRPN(new String[]{"2","1","+","3","*"});
+        Leetcode_643 llLeetcode_643 = new Leetcode_643();
+        llLeetcode_643.findMaxAverage(new int[]{-1}, 1);
     }
 }

@@ -1,6 +1,6 @@
 # GLDailyCode
 
-日常 LeetCode 刷题记录，共 **142** 题。
+日常 LeetCode 刷题记录，共 **143** 题。
 
 | 序号 | 分类 | 题目 | 实现 | 题解 |
 | --- | --- | --- | --- | --- |
@@ -146,6 +146,7 @@
 | 140 | 堆 | [#347 前K个高频元素](https://leetcode.cn/problems/top-k-frequent-elements/) | [Leetcode_347.java](code/src/main/java/gldailycode/array/Leetcode_347.java) | [题解](solutions/heap/Leetcode-347-前K个高频元素.md) |
 | 141 | 单调栈 | [#496 下一个更大元素 I](https://leetcode.cn/problems/next-greater-element-i/) | [Leetcode_496.java](code/src/main/java/gldailycode/stack/Leetcode_496.java) | [题解](solutions/stack/Leetcode-496-下一个更大元素I.md) |
 | 142 | 栈 | [#150 逆波兰表达式求值](https://leetcode.cn/problems/evaluate-reverse-polish-notation/) | [Leetcode_150.java](code/src/main/java/gldailycode/stack/Leetcode_150.java) | [题解](solutions/stack/Leetcode-150-逆波兰表达式求值.md) |
+| 143 | 滑动窗口 | [#643 子数组最大平均数 I](https://leetcode.cn/problems/maximum-average-subarray-i/) | [Leetcode_643.java](code/src/main/java/gldailycode/array/Leetcode_643.java) | [题解](solutions/array/Leetcode-643-子数组最大平均数I.md) |
 
 ## 总结文章
 

@@ -22,32 +22,19 @@ public class Leetcode_150 {
                 continue;
             }
 
-              if (stack.size() <= 1) {
-                    return 0;
-                }
+            if (stack.size() <= 1) {
+                return 0;
+            }
             int firstValue = stack.pop();
             int secondvalue = stack.pop();
             if (tempString.equals("+")) {
-              
-
                 stack.push(firstValue + secondvalue);
             } else if (tempString.equals("-")) {
-                if (stack.size() <= 1) {
-                    return 0;
-                }
                 stack.push(secondvalue - firstValue);
             } else if (tempString.equals("*")) {
-                if (stack.size() <= 1) {
-                    return 0;
-                }
                 stack.push(firstValue * secondvalue);
             } else if (tempString.equals("/")) {
-                if (stack.size() <= 1) {
-                    return 0;
-                }
                 stack.push(secondvalue / firstValue);
-            } else {
-                
             }
         }
 
@@ -57,6 +44,4 @@ public class Leetcode_150 {
             return stack.pop();
         }
     }
-
-
 }
