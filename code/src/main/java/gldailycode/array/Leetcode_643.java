@@ -20,11 +20,10 @@ public class Leetcode_643 {
             } else {
                 totalSum += nums[index];
                 totalSum -= nums[beginIndex];
-
                 beginIndex++;
             }
 
-            if (index - beginIndex  == k) {
+            if (index - beginIndex + 1 == k) {
                 resultValue = Math.max(resultValue, totalSum);
             }
         }
