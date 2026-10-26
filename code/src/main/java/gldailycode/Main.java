@@ -7,6 +7,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 
+import gldailycode.array.Leetcode_347;
 import gldailycode.backtrack.Leetcode_17;
 import gldailycode.backtrack.Leetcode_491;
 import gldailycode.common.ListNode;
@@ -18,6 +19,7 @@ import gldailycode.dp.Leetcode_139;
 import gldailycode.dp.Leetcode_343;
 import gldailycode.hash.Leetcode_49;
 import gldailycode.link_list.Leetcode_2;
+import gldailycode.stack.Leetcode_150;
 import gldailycode.string.Leetcode_3;
 
 
@@ -28,7 +30,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        Leetcode_27 leetcode = new Leetcode_27();
-        leetcode.removeElement(new int[]{3, 2, 2, 3}, 3);
+        Leetcode_150 leetcode_150 = new Leetcode_150();
+        leetcode_150.evalRPN(new String[]{"2","1","+","3","*"});
     }
 }

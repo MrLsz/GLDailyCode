@@ -1,6 +1,6 @@
 # GLDailyCode
 
-日常 LeetCode 刷题记录，共 **139** 题。
+日常 LeetCode 刷题记录，共 **142** 题。
 
 | 序号 | 分类 | 题目 | 实现 | 题解 |
 | --- | --- | --- | --- | --- |
@@ -143,6 +143,9 @@
 | 137 | Tree | [#129 求根节点到叶节点数字之和](https://leetcode.cn/problems/sum-root-to-leaf-numbers/) | [Leetcode_129.java](code/src/main/java/gldailycode/tree/Leetcode_129.java) | [题解](solutions/tree/Leetcode-129-求根节点到叶节点数字之和.md) |
 | 138 | Tree | [#993 二叉树的堂兄弟节点](https://leetcode.cn/problems/cousins-in-binary-tree/) | [Leetcode_993.java](code/src/main/java/gldailycode/tree/Leetcode_993.java) | [题解](solutions/tree/Leetcode-993-二叉树的堂兄弟节点.md) |
 | 139 | Tree | [#450 删除二叉搜索树中的节点](https://leetcode.cn/problems/delete-node-in-a-bst/) | [Leetcode_450.java](code/src/main/java/gldailycode/tree/Leetcode_450.java) | [题解](solutions/tree/Leetcode-450-删除二叉搜索树中的节点.md) |
+| 140 | 堆 | [#347 前K个高频元素](https://leetcode.cn/problems/top-k-frequent-elements/) | [Leetcode_347.java](code/src/main/java/gldailycode/array/Leetcode_347.java) | [题解](solutions/heap/Leetcode-347-前K个高频元素.md) |
+| 141 | 单调栈 | [#496 下一个更大元素 I](https://leetcode.cn/problems/next-greater-element-i/) | [Leetcode_496.java](code/src/main/java/gldailycode/stack/Leetcode_496.java) | [题解](solutions/stack/Leetcode-496-下一个更大元素I.md) |
+| 142 | 栈 | [#150 逆波兰表达式求值](https://leetcode.cn/problems/evaluate-reverse-polish-notation/) | [Leetcode_150.java](code/src/main/java/gldailycode/stack/Leetcode_150.java) | [题解](solutions/stack/Leetcode-150-逆波兰表达式求值.md) |
 
 ## 总结文章
 
