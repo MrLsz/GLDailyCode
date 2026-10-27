@@ -1,6 +1,8 @@
 package gldailycode.string;
 
 import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
 
 public class Leetcode_438 {
@@ -10,22 +12,30 @@ public class Leetcode_438 {
         }
 
         List<Integer> resultList = new ArrayList<>();
-        int beginIndex = 0;
-        StringBuilder stringBuilder = new StringBuilder();
-        for (int index = 0; index < p.length() - 1; index++) {
-            stringBuilder.append(s.charAt(index));
+    
+        int[] pCountArray = new int[26];
+        for (int index = 0; index < p.length(); index++) {
+            pCountArray[p.charAt(index) - 'a']++;
         }
 
-        for (int index = p.length() - 1; index < s.length(); index++) {
-            stringBuilder.deleteCharAt(0);
-            stringBuilder.append(index);
-            if (judgeString(stringBuilder, p)) {
-                resultList.add(index);
-            }
-        }
-    }
 
-    private boolean judgeString(StringBuilder stringBuilder, String p) {
-        return false;
+        int[] sCountArray = new int[26];
+        for (int index = 0; index < p.length(); index++) {
+            sCountArray[s.charAt(index) - 'a']++;
+        }
+
+        if (Arrays.equals(pCountArray, sCountArray)) {
+            resultList.add(0);
+        }
+
+        for (int index = p.length(); index < s.length(); index++) {
+            sCountArray[s.charAt(index - p.length()) - 'a']--;
+            sCountArray[s.charAt(index) - 'a']++;
+           if (Arrays.equals(pCountArray, sCountArray)) {
+                resultList.add(index - p.length() + 1);
+           }
+        }
+
+        return resultList;
     }
 }

@@ -22,6 +22,7 @@ import gldailycode.hash.Leetcode_49;
 import gldailycode.link_list.Leetcode_2;
 import gldailycode.stack.Leetcode_150;
 import gldailycode.string.Leetcode_3;
+import gldailycode.string.Leetcode_438;
 
 
 
@@ -31,7 +32,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        Leetcode_643 llLeetcode_643 = new Leetcode_643();
-        llLeetcode_643.findMaxAverage(new int[]{-1}, 1);
+        Leetcode_438 leetcode_438 = new Leetcode_438();
+        leetcode_438.findAnagrams("cbaebabacd", "abc");
     }
 }
