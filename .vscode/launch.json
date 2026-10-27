@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug Main (javac)",
+            "request": "launch",
+            "mainClass": "gldailycode.Main",
+            "classPaths": [
+                "${workspaceFolder}/code/out"
+            ],
+            "preLaunchTask": "javac build",
+            "console": "internalConsole"
+        }
+    ]
+}

@@ -6,3 +6,6 @@ build
 
 # Ignore IDE compiled output directory
 bin
+
+# Ignore javac compiled output directory
+out
