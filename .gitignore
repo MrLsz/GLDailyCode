@@ -9,3 +9,6 @@ bin
 
 # Ignore javac compiled output directory
 out
+
+# Ignore WorkBuddy project data
+.workbuddy/
