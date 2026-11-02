@@ -1,6 +1,6 @@
 # GLDailyCode
 
-日常 LeetCode 刷题记录，共 **153** 题。
+日常 LeetCode 刷题记录，共 **159** 题。
 
 | 序号 | 分类 | 题目 | 实现 | 题解 |
 | --- | --- | --- | --- | --- |
@@ -157,6 +157,12 @@
 | 151 | 贪心 | [#452 用最少数量的箭引爆气球](https://leetcode.cn/problems/minimum-number-of-arrows-to-burst-balloons/) | [Leetcode_452.java](code/src/main/java/gldailycode/greedy/Leetcode_452.java) | [题解](solutions/greedy/Leetcode-452-用最少数量的箭引爆气球.md) |
 | 152 | Tree | [#222 完全二叉树的节点个数](https://leetcode.cn/problems/count-complete-tree-nodes/) | [Leetcode_222.java](code/src/main/java/gldailycode/tree/Leetcode_222.java) | [题解](solutions/tree/Leetcode-222-完全二叉树的节点个数.md) |
 | 153 | Tree | [#1448 统计二叉树中好节点的数目](https://leetcode.cn/problems/count-good-nodes-in-binary-tree/) | [Leetcode_1448.java](code/src/main/java/gldailycode/tree/Leetcode_1448.java) | [题解](solutions/tree/Leetcode-1448-统计二叉树中好节点的数目.md) |
+| 154 | 数组 | [#118 杨辉三角](https://leetcode.cn/problems/pascals-triangle/) | [Leetcode_118.java](code/src/main/java/gldailycode/array/Leetcode_118.java) | [题解](solutions/array/Leetcode-118-杨辉三角.md) |
+| 155 | 动态规划 | [#120 三角形最小路径和](https://leetcode.cn/problems/triangle/) | [Leetcode_120.java](code/src/main/java/gldailycode/array/Leetcode_120.java) | [题解](solutions/array/Leetcode-120-三角形最小路径和.md) |
+| 156 | DFS/BFS | [#695 岛屿的最大面积](https://leetcode.cn/problems/max-area-of-island/) | [Leetcode_695.java](code/src/main/java/gldailycode/dfs_bfs/Leetcode_695.java) | [题解](solutions/dfs_bfs/Leetcode-695-岛屿的最大面积.md) |
+| 157 | 链表 | [#83 删除排序链表中的重复元素](https://leetcode.cn/problems/remove-duplicates-from-sorted-list/) | [Leetcode_83.java](code/src/main/java/gldailycode/link_list/Leetcode_83.java) | [题解](solutions/link_list/Leetcode-83-删除排序链表中的重复元素.md) |
+| 158 | 链表 | [#142 环形链表 II](https://leetcode.cn/problems/linked-list-cycle-ii/) | [Leetcode_142.java](code/src/main/java/gldailycode/link_list/Leetcode_142.java) | [题解](solutions/link_list/Leetcode-142-环形链表II.md) |
+| 159 | Queue | [#933 最近的请求次数](https://leetcode.cn/problems/number-of-recent-calls/) | [Leetcode_933.java](code/src/main/java/gldailycode/queue/Leetcode_933.java) | [题解](solutions/queue/Leetcode-933-最近的请求次数.md) |
 
 ## 总结文章
 

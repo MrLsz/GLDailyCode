@@ -7,6 +7,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 
+import gldailycode.array.Leetcode_120;
 import gldailycode.array.Leetcode_347;
 import gldailycode.array.Leetcode_643;
 import gldailycode.backtrack.Leetcode_17;
@@ -18,6 +19,7 @@ import gldailycode.double_point.Leetcode_27;
 import gldailycode.double_point.Leetcode_75;
 import gldailycode.dp.Leetcode_139;
 import gldailycode.dp.Leetcode_343;
+import gldailycode.greedy.Leetcode_452;
 import gldailycode.hash.Leetcode_49;
 import gldailycode.link_list.Leetcode_2;
 import gldailycode.stack.Leetcode_150;
@@ -31,8 +33,19 @@ public class Main {
         return "Hello World!";
     }
 
+//     2
+// 3 4
+// 6 5 7
+// 4 1 8 3
     public static void main(String[] args) {
-        Leetcode_438 leetcode_438 = new Leetcode_438();
-        leetcode_438.findAnagrams("cbaebabacd", "abc");
+        Leetcode_120 leetcode_120 = new Leetcode_120();
+        List<List<Integer>> tempList = new ArrayList<>();
+        tempList.add(new ArrayList<>(List.of(2)));
+        tempList.add(new ArrayList<>(List.of(3, 4)));
+        tempList.add(new ArrayList<>(List.of(6, 5, 7)));
+        tempList.add(new ArrayList<>(List.of(4, 1, 8, 3)));
+
+
+        leetcode_120.minimumTotal(tempList);
     }
 }
