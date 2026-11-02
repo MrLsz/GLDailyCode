@@ -1,6 +1,6 @@
 # GLDailyCode
 
-日常 LeetCode 刷题记录，共 **159** 题。
+日常 LeetCode 刷题记录，共 **160** 题。
 
 | 序号 | 分类 | 题目 | 实现 | 题解 |
 | --- | --- | --- | --- | --- |
@@ -163,6 +163,7 @@
 | 157 | 链表 | [#83 删除排序链表中的重复元素](https://leetcode.cn/problems/remove-duplicates-from-sorted-list/) | [Leetcode_83.java](code/src/main/java/gldailycode/link_list/Leetcode_83.java) | [题解](solutions/link_list/Leetcode-83-删除排序链表中的重复元素.md) |
 | 158 | 链表 | [#142 环形链表 II](https://leetcode.cn/problems/linked-list-cycle-ii/) | [Leetcode_142.java](code/src/main/java/gldailycode/link_list/Leetcode_142.java) | [题解](solutions/link_list/Leetcode-142-环形链表II.md) |
 | 159 | Queue | [#933 最近的请求次数](https://leetcode.cn/problems/number-of-recent-calls/) | [Leetcode_933.java](code/src/main/java/gldailycode/queue/Leetcode_933.java) | [题解](solutions/queue/Leetcode-933-最近的请求次数.md) |
+| 160 | 链表 | [#876 链表的中间结点](https://leetcode.cn/problems/middle-of-the-linked-list/) | [Leetcode_876.java](code/src/main/java/gldailycode/link_list/Leetcode_876.java) | [题解](solutions/link_list/Leetcode-876-链表的中间结点.md) |
 
 ## 总结文章
 
