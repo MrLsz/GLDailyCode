@@ -8,7 +8,9 @@ import java.util.HashMap;
 import java.util.List;
 
 import gldailycode.array.Leetcode_120;
+import gldailycode.array.Leetcode_240;
 import gldailycode.array.Leetcode_347;
+import gldailycode.array.Leetcode_54;
 import gldailycode.array.Leetcode_643;
 import gldailycode.backtrack.Leetcode_17;
 import gldailycode.backtrack.Leetcode_491;
@@ -32,20 +34,9 @@ public class Main {
     public String getGreeting() {
         return "Hello World!";
     }
-
-//     2
-// 3 4
-// 6 5 7
-// 4 1 8 3
     public static void main(String[] args) {
-        Leetcode_120 leetcode_120 = new Leetcode_120();
-        List<List<Integer>> tempList = new ArrayList<>();
-        tempList.add(new ArrayList<>(List.of(2)));
-        tempList.add(new ArrayList<>(List.of(3, 4)));
-        tempList.add(new ArrayList<>(List.of(6, 5, 7)));
-        tempList.add(new ArrayList<>(List.of(4, 1, 8, 3)));
-
-
-        leetcode_120.minimumTotal(tempList);
+        int[][] matrix = new int[][]{{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
+        Leetcode_54 leetcode = new Leetcode_54();
+        leetcode.spiralOrder(matrix);
     }
 }
